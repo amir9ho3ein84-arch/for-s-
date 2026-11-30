@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Date Me? ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="hearts"></div>
+
+<section id="page1" class="page active">
+
+    <h1>Hey Beautiful ❤️</h1>
+
+    <p>
+        I have something special to ask you...
+    </p>
+
+    <button id="startBtn">
+        Continue 💖
+    </button>
+
+</section>
+
+
+
+<section id="page2" class="page">
+
+<h1>
+Will You Go On A Date With Me? 🥹❤️
+</h1>
+
+<div class="btns">
+
+<button id="yesBtn">
+YES 💖
+</button>
+
+<button id="noBtn">
+NO 😅
+</button>
+
+</div>
+
+</section>
+
+
+
+<section id="page3" class="page">
+
+<h1>
+YAYYYYY!! ❤️🥳
+</h1>
+
+<p class="subtitle">
+I knew you'd say YES 😍
+</p>
+
+<div class="card">
+
+<label>📍 Where do you want to go?</label>
+
+<select id="place">
+
+<option>Coffee ☕</option>
+
+<option>Restaurant 🍽️</option>
+
+<option>Movie 🎬</option>
+
+<option>Long Drive 🚗</option>
+
+<option>Park 🌳</option>
+
+<option>You Decide ❤️</option>
+
+</select>
+
+<label>📅 Which Day?</label>
+
+<input type="date">
+
+<label>⏰ Preferred Time</label>
+
+<input type="time">
+
+<label>💌 Any Message?</label>
+
+<textarea
+placeholder="Write something cute..."
+></textarea>
+
+<button id="submitBtn">
+Confirm Date ❤️
+</button>
+
+</div>
+
+</section>
+
+
+
+<section id="page4" class="page">
+
+<div class="success">
+
+<h1>
+❤️ Date Confirmed ❤️
+</h1>
+
+<h2>
+See You Soon 🥹
+</h2>
+
+<p>
+
+I can't wait to spend
+a beautiful day with you.
+
+</p>
+
+<div class="love">
+
+❤️ ❤️ ❤️
+
+</div>
+
+<button onclick="location.reload()">
+
+Start Again
+
+</button>
+
+</div>
+
+</section>
+
+<canvas id="confetti"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
